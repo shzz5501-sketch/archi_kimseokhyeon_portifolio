@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>신구대학교 건축학과 김석현 | Architectural Portfolio</title>
+    <!-- Google Fonts: Space Grotesk & Pretendard fallback -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;700&family=Space+Grotesk:wght@400;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Architectural Grid Line Effect -->
+    <div class="blueprint-grid"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-bold">ARCHI</span><span class="logo-light">FOLIO</span>
+            <span class="badge">STUDIO 2026</span>
+        </div>
+        <nav class="nav">
+            <a href="curriculum.html" style="color: var(--accent); font-weight: 700;">📖 수업로드맵</a>
+            <a href="#about">About us</a>
+            <a href="#projects">Projects</a>
+            <a href="#viewer-section">Mass &amp; Space</a>
+            <a href="#design-rationale">Design Rationale</a>
+            <a href="#contact" class="btn-nav">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="about">
+            <div class="hero-content">
+                <p class="hero-tag">SHINGU UNIVERSITY · DEPT. OF ARCHITECTURE</p>
+                <h1 class="hero-title">
+                    신구대학교 건축학과 김석현<br>
+                    <span>정자에서 피어난 꽃, 도시의 숨결을 만개하다.</span>
+                </h1>
+                <p class="hero-desc">
+                    안녕하세요! <strong>신구대학교 건축학과 김석현</strong>의 포트폴리오입니다.<br>
+                    지역의 역사적 뿌리인 <strong>'정자'</strong>의 정체성을 현대적으로 계승하고, 사선으로 뻗어나가는 역동적인 매스와 빛이 머무는 중정을 통해 세대와 교육을 잇는
+                    커뮤니티 건축을 설계합니다.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-primary">작품 둘러보기</a>
+                    <a href="#design-rationale" class="btn-secondary">
+                        <span class="sparkle">✦</span> 컨셉 &amp; 매스 핵심 브리핑
+                    </a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <span class="stat-num">계승</span>
+                    <span class="stat-label">매스의 유기적 연결 &amp; 정자의 정체성</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">만개</span>
+                    <span class="stat-label">상층으로 사선 확장되는 역동적 외관</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">중정</span>
+                    <span class="stat-label">빛이 머무는 세대·교육 커뮤니티 공간</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Filter & Gallery -->
+        <section class="projects-section" id="projects">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Selected Works</h2>
+                    <p class="section-sub">지역의 역사와 교육·커뮤니티를 잇는 복합문화센터 프로젝트</p>
+                </div>
+                <div class="filter-group">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="cultural">Cultural &amp; Community</button>
+                </div>
+            </div>
+
+            <!-- Project Cards Grid -->
+            <div class="projects-grid">
+                <!-- Uploaded Project 1 -->
+                <article class="project-card" data-category="cultural" onclick="openProjectModal(1)">
+                    <div class="project-thumb">
+                        <img src="models/Enscape_2026-10-08-16-27-42.png" alt="정자에서 피어난 꽃, 도시의 숨결을 만개하다." loading="lazy">
+                        <div class="project-overlay">
+                            <span>렌더링 갤러리 &amp; 컨셉 다이어그램 보기 ↗</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-cat">Cultural &amp; Community</span>
+                            <span class="project-year">정자동 복합문화센터</span>
+                        </div>
+                        <h3 class="project-name">정자에서 피어난 꽃, 도시의 숨결을 만개하다.</h3>
+                        <p class="project-summary">
+                            지역의 역사적 뿌리인 '정자'의 정체성을 현대적으로 계승하여, 사선으로 뻗어나가는 역동적인 외관과 빛이 머무는 중정을 갖춘 복합문화센터 계획안입니다.
+                        </p>
+                        <div class="keyword-chips">
+                            <span class="keyword-chip">#계승 · 유기적 연결</span>
+                            <span class="keyword-chip">#만개 · 사선 확장 매스</span>
+                            <span class="keyword-chip">#빛이 머무는 중정</span>
+                            <span class="keyword-chip">#교육체험 + 전통문화센터</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Massing & Spatial Image Section -->
+        <section class="viewer-section" id="viewer-section">
+            <div class="section-header center">
+                <span class="badge-blue">Mass &amp; Spatial Image</span>
+                <h2 class="section-title">계승과 만개의 매스 &amp; 공간 스터디</h2>
+                <p class="section-sub">기단부의 유기적 연결과 상층으로 사선 확장되는 매스, 빛이 머무는 중정 구성을 이미지로 확인할 수 있습니다.</p>
+            </div>
+
+            <div class="viewer-container">
+                <div id="mass-image-wrap">
+                    <img id="mass-showcase-img" src="models/Enscape_2026-10-08-16-27-42.png" alt="계승과 만개의 건축 매스 이미지">
+                    <div id="mass-image-fallback" class="mass-image-fallback" style="display: none;">
+                        <span class="anno-tag">ARCHITECTURAL IMAGE SLOT</span>
+                        <h4>이미지 파일 연동 대기 중</h4>
+                        <p><code>models/</code> 폴더에 프로젝트 이미지(.jpg, .png 등)를 넣으시면 이 영역에 매스 및 공간 이미지가 표시됩니다.</p>
+                    </div>
+                </div>
+                <div class="viewer-controls">
+                    <div>
+                        <p class="control-title">EXPLORE KEY ELEMENTS</p>
+                        <div class="control-panel">
+                            <button class="v-btn part-btn active" onclick="selectMassElement('overall', this)">🏛️ 전체 매스 (계승 &amp; 만개)</button>
+                            <button class="v-btn part-btn" onclick="selectMassElement('podium', this)">🌿 계승 기단부 (유기적 연결)</button>
+                            <button class="v-btn part-btn" onclick="selectMassElement('tower', this)">🌸 만개 매스 (상층 사선 확장)</button>
+                            <button class="v-btn part-btn" onclick="selectMassElement('atrium', this)">✨ 빛이 머무는 중정 (Courtyard)</button>
+                            <button class="v-btn part-btn" onclick="selectMassElement('roof', this)">🏯 정자 캐노피 (Pavilion Roof)</button>
+                        </div>
+                    </div>
+
+                    <div class="mass-annotation-box" id="mass-annotation">
+                        <span class="anno-tag">DESIGN ELEMENT</span>
+                        <h4 id="anno-title">전체 매스 (계승 &amp; 만개)</h4>
+                        <p id="anno-desc">유기적으로 이어지는 하부 기단 위에 상층으로 올라갈수록 사선으로 넓어지는 매스와 중심 중정을 결합한 복합문화센터 매스 계획입니다.</p>
+                    </div>
+
+                    <div class="viewer-specs">
+                        <div class="spec-item">
+                            <span>CONCEPT</span>
+                            <strong>정자(亭子) · 꽃의 만개</strong>
+                        </div>
+                        <div class="spec-item">
+                            <span>PROGRAM</span>
+                            <strong>교육·체험 + 전통문화센터</strong>
+                        </div>
+                        <div class="spec-item">
+                            <span>MASSING</span>
+                            <strong>유기적 연결 · 사선 확장 · 중정</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Architectural Design Rationale & Audience Briefing Section -->
+        <section class="docent-section" id="design-rationale">
+            <div class="rationale-card">
+                <div class="rationale-header">
+                    <div>
+                        <span class="badge-blue">Concept &amp; Mass Briefing</span>
+                        <h3 class="rationale-title">핵심 콘셉트 및 도출 프로세스 브리핑</h3>
+                        <p class="rationale-sub">역사적 정체성의 '계승'과 도시를 향한 '만개'가 프로그램과 매스 디자인으로 구현된 과정을 확인하세요.</p>
+                    </div>
+                    <div class="rationale-tabs">
+                        <button class="r-tab active" onclick="switchBriefing('concept')">🌸 핵심 컨셉 개요</button>
+                        <button class="r-tab" onclick="switchBriefing('urban')">🏫 입지 &amp; 커뮤니티 시너지</button>
+                        <button class="r-tab" onclick="switchBriefing('structure')">📐 매스 디자인 적용 요소</button>
+                        <button class="r-tab" onclick="switchBriefing('computational')">📊 컨셉 도출 다이어그램</button>
+                    </div>
+                </div>
+
+                <div class="briefing-display" id="briefing-display">
+                    <!-- Populated dynamically via script.js -->
+                </div>
+
+                <!-- Concept Derivation Logic -->
+                <div class="computational-workflow">
+                    <h4 class="workflow-title">🌱 컨셉 도출 과정 및 매스 디자인 적용 요약</h4>
+                    <div class="workflow-grid">
+                        <div class="wf-item">
+                            <span class="wf-step">01. 계승 (Continuity)</span>
+                            <strong>매스의 유기적 연결</strong>
+                            <p>지역의 역사적 뿌리인 '정자'의 정체성을 끊이지 않고 이어지는 유기적 공간 흐름으로 계승합니다.</p>
+                        </div>
+                        <div class="wf-item">
+                            <span class="wf-step">02. 만개 (Blooming)</span>
+                            <strong>상층 사선 확장 매스</strong>
+                            <p>꽃이 피어나듯 상층으로 올라갈수록 사선으로 넓어지는 역동적인 외관과 빛이 머무는 중정을 형성합니다.</p>
+                        </div>
+                        <div class="wf-item">
+                            <span class="wf-step">03. 프로그램 도출 (Synergy)</span>
+                            <strong>교육·체험 + 전통문화센터</strong>
+                            <p>학군지 기반의 학교 연계 교육·체험기관과 정자동 유래를 담은 전통문화센터가 결합된 랜드마크를 완성합니다.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Detail Modal -->
+    <div class="modal-backdrop" id="project-modal" onclick="closeProjectModal(event)">
+        <div class="modal-box">
+            <button class="btn-close" onclick="closeProjectModal()">&times;</button>
+            <div class="modal-content" id="modal-content-body">
+                <!-- Dynamically populated via script.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-inner">
+            <div>
+                <p class="f-name">신구대학교 건축학과 김석현</p>
+                <p class="f-sub">Dept. of Architecture, Shingu University</p>
+                <p class="f-mail">Email: shzz5501@gmail.com</p>
+            </div>
+            <div class="f-links">
+                <a href="#about">About</a>
+                <a href="#projects">Project</a>
+                <a href="#viewer-section">Mass &amp; Space</a>
+            </div>
+        </div>
+        <div class="f-copy">© 2026 Architectural Portfolio. Built with Vibe Coding (Antigravity IDE).</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
